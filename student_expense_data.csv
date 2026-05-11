@@ -1,0 +1,24 @@
+Date,Amount,Type,Category,Payment_Mode,Short_Note,Month,Day_Type,Need_or_Want
+03/27/2026,500,Expense,Entertainment,UPI,College Hangout with Friends,March,Weekday,Want
+03/02/2026,90,Expense,Entertainment,UPI,Sports,March,Weekday,Want
+03/17/2026,60,Expense,Family,UPI,Friends B'day Party,March,Weekday,Want
+03/20/2026,40,Expense,Travel,UPI,Travelling,March,Weekday,Want
+03/20/2026,100,Expense,Food,UPI,Mc'Donalds,March,Weekday,Want
+03/20/2026,150,Expense,Shopping,UPI,Last Day in College,March,Weekday,Want
+03/24/2026,370,Expense,Entertainment,UPI,Movie,March,Weekday,Want
+03/24/2026,600,Expense,Investments,UPI,SIP and Stocks,March,Weekday,Want
+04/20/2026,530,Expense,Family,UPI,Personal Expenses,April,Weekday,Need
+03/11/2026,800,Expense,Shopping,UPI,Groceries,March,Weekday,Need
+04/01/2026,400,Expense,Entertainment,UPI,Party,April,Weekday,Want
+04/15/2026,6625,Expense,Shopping,UPI,Essential Dryfruits and Appliances bought,April,Weekday,Need
+04/15/2026,9000,Income,Shopping,UPI,Income Received for Buying Essential's,April,Weekday,Want
+04/27/2026,650,Expense,Household,UPI,Personal Expenses,April,Weekday,Need
+03/14/2026,1500,Income,Pocket Money,UPI,My Personal Expenses,March,Weekend,Need
+04/28/2026,1000,Expense,Investments,UPI,SIP and Stocks,April,Weekday,Want
+03/05/2026,100,Expense,Investments,UPI,SIP,March,Weekday,Need
+04/17/2026,260,Expense,Misc,Cash,Day Out,April,Weekday,Want
+04/20/2026,350,Expense,Investments,Hybrid,Stocks,April,Weekday,Want
+04/20/2026,200,Expense,Travel,Hybrid,Travel to Walk,April,Weekday,Want
+03/11/2026,2000,Income,Shopping,UPI,Buying groceries ,March,Weekday,Need
+03/14/2026,1665,Expense,Shopping,UPI,Shopping,March,Weekend,Need
+04/03/2026,300,Expense,Travel,Hybrid,Daily Vehicle Essenstials,April,Weekday,Need
